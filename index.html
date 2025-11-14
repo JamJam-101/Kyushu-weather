@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Kyushu Weather Widgets</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      font-family: system-ui, Arial, sans-serif;
+      margin: 20px;
+      background: #f7f7f7;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .widget-card {
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 14px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Kyushu Weather</h2>
+
+  <div class="grid">
+
+    <div class="widget-card">
+      <a class="weatherwidget-io"
+         href="https://forecast7.com/en/33d8830d88/kitakyushu/"
+         data-label_1="KITAKYUSHU"
+         data-label_2="WEATHER"
+         data-theme="original">
+        KITAKYUSHU WEATHER
+      </a>
+    </div>
+
+    <div class="widget-card">
+      <a class="weatherwidget-io"
+         href="https://forecast7.com/en/33d284/131d49/beppu/"
+         data-label_1="BEPPU"
+         data-label_2="WEATHER"
+         data-theme="original">
+        BEPPU WEATHER
+      </a>
+    </div>
+
+    <div class="widget-card">
+      <a class="weatherwidget-io"
+         href="https://forecast7.com/en/33d239/131d61/oita/"
+         data-label_1="OITA"
+         data-label_2="WEATHER"
+         data-theme="original">
+        OITA WEATHER
+      </a>
+    </div>
+
+    <div class="widget-card">
+      <a class="weatherwidget-io"
+         href="https://forecast7.com/en/33d2583/131d3197/yufuin/"
+         data-label_1="YUFUIN"
+         data-label_2="WEATHER"
+         data-theme="original">
+        YUFUIN WEATHER
+      </a>
+    </div>
+
+    <div class="widget-card">
+      <a class="weatherwidget-io"
+         href="https://forecast7.com/en/32d884/131d105/aso/"
+         data-label_1="ASO"
+         data-label_2="WEATHER"
+         data-theme="original">
+        ASO WEATHER
+      </a>
+    </div>
+
+  </div>
+
+  <script>
+    !function(d, s, id){
+      var js, fjs = d.getElementsByTagName(s)[0];
+      if (!d.getElementById(id)){
+        js = d.createElement(s);
+        js.id = id;
+        js.src = 'https://weatherwidget.io/js/widget.min.js';
+        fjs.parentNode.insertBefore(js, fjs);
+      }
+    }(document, 'script', 'weatherwidget-io-js');
+  </script>
+
+</body>
+</html>
